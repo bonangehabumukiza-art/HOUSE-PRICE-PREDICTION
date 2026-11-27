@@ -1,0 +1,39 @@
+
+MODEL EVALUATION REPORT
+
+Model:
+Multiple Linear Regression
+
+Target Variable:
+House_Price_Million_RWF
+
+Evaluation Results:
+
+MAE: 83.9362 Million RWF
+MSE: 45662.7401
+RMSE: 213.6884 Million RWF
+R2 Score: -0.0177
+
+INTERPRETATION:
+
+The Multiple Linear Regression model was evaluated using
+Mean Absolute Error, Mean Squared Error, Root Mean Squared
+Error and the R-squared coefficient.
+
+The MAE indicates that the average absolute difference
+between actual and predicted house prices is
+83.9362 Million RWF.
+
+The RMSE indicates the scale of prediction errors in
+the original house price unit.
+
+The R-squared score indicates that the model explains
+approximately -1.77% of the variation in
+house prices in the testing dataset.
+
+CONCLUSION:
+
+The evaluation results provide an assessment of the
+model's ability to predict house prices. The model's
+performance should be considered alongside the prediction
+errors and residual analysis.
